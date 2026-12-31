@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mirenzo Studios | Last Relay</title>
+<meta name="description" content="Discover Last Relay, a mobile zombie survival defence game from Mirenzo Studios in Brisbane, Australia. Build by day and fight through the night.">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="studio.css">
+</head>
+<body id="top">
+<svg aria-hidden="true" style="position:absolute;width:0;height:0"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><rect x="2.5" y="3" width="19" height="18" rx="2.5"/><circle cx="8" cy="8.5" r="1.6"/><path d="m3 18 5-5 3.5 3.5 5-6 5 6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="1.6" width="13" height="21" rx="2.5"/><path d="M11 19.6h2"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5Z"/><path d="M12 6v11"/></symbol>
+<symbol id="game" viewBox="0 0 24 24"><path d="M7 5h10q4 0 5 11 0 7-6-1H8q-6 8-6 1Q3 5 7 5Z"/><path d="M5 10h5m-2.5-2.5v5M15 11h.4M18 9h.4"/></symbol>
+<symbol id="radio" viewBox="0 0 24 24"><circle cx="12" cy="10" r="2"/><path d="m12 12-4 10m4-10 4 10M7.5 5.5a6.4 6.4 0 0 0 0 9M16.5 5.5a6.4 6.4 0 0 1 0 9M5 2a10.4 10.4 0 0 0 0 16M19 2a10.4 10.4 0 0 1 0 16"/></symbol>
+</defs></svg>
+<header>
+<a class="brand" href="#top"><img src="mark.svg" alt=""><span>MIRENZO<small>STUDIOS</small></span></a>
+<nav id="links"><a href="#top">Home</a><a href="#gameplay">Last Relay</a><a href="#studio">Our studio</a></nav>
+<a href="#contact" class="contact">Get in touch <svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="links">☰</button>
+</header>
+<main>
+<section class="hero" aria-label="Featured game">
+<div class="scene"></div>
+<div class="intro">
+<div class="eyebrow"><i></i>Featured game</div>
+<h1><img src="LastRelay-stacked.webp" alt="Last Relay"></h1>
+<p>Build by day. Fight through the night.</p>
+<div class="buttons"><a class="primary" href="#gameplay">Explore game <svg><use href="#arrow"/></svg></a><button class="secondary" id="art"><svg><use href="#photo"/></svg>View artwork</button></div>
+</div>
+</section>
+<dl class="facts">
+<div><dt><svg><use href="#phone"/></svg>Platform</dt><dd>Android</dd></div>
+<div><dt><svg><use href="#shield"/></svg>Genre</dt><dd>Survival Defence</dd></div>
+<div><dt><svg><use href="#game"/></svg>Game modes</dt><dd>Arcade &amp; Endless</dd></div>
+<div><dt><svg><use href="#radio"/></svg>Status</dt><dd><span class="dot"></span>Closed Beta</dd></div>
+</dl>
+<section id="gameplay" class="block">
+<div class="portrait"><img src="LastRelay-Avatar.webp" alt="The orange-hooded defender of the relay station"></div>
+<div><div class="eyebrow"><i></i>Last Relay</div>
+<h2>Keep the signal alive.</h2>
+<p>One radio outpost. A limited supply of scrap. And a horde of zombies closing in after dark.</p>
+<div class="choices" aria-label="Gameplay guide" role="group">
+<button aria-pressed="true">Day</button><button aria-pressed="false">Night</button><button aria-pressed="false">Modes</button>
+</div>
+<div aria-live="polite" class="guide"><h3>Fortify the outpost</h3><p>Spend scrap on barricades, floodlights and automated turrets. A second sentry can cover another approach, but you’ll need enough light to see what’s coming.</p></div>
+</div>
+</section>
+<section class="block studio" id="studio">
+<div><div class="eyebrow"><i></i>Our studio</div><h2>Mirenzo Studios</h2></div>
+<p>We’re the game development studio of Mirenzo Media, based in Brisbane, Australia. We make original games for mobile. Our current project, Last Relay, is in closed beta on Android.</p>
+</section>
+</main>
+<footer id="contact"><div><div class="eyebrow">Get in touch</div><a id="email">hello@example.com</a></div><div>© 2026 Mirenzo Studios<br>A Mirenzo Media company</div><a href="#top">Back to top ↑</a></footer>
+<dialog aria-label="Last Relay artwork"><button id="close" aria-label="Close artwork">×</button><img src="LastRelay-KeyArt.webp" alt="A defender facing the horde at the floodlit relay outpost" id="image"><div class="controls"><button aria-label="Previous artwork" id="prev">←</button><span aria-live="polite">Key art · 1 / 2</span><button aria-label="Next artwork" id="next">→</button></div></dialog>
+<script src="studio.js"></script></body></html>
